@@ -1,0 +1,30 @@
+{
+  "name": "playwright-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DaniilBechin/playwright-tests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DaniilBechin/playwright-tests/issues"
+  },
+  "homepage": "https://github.com/DaniilBechin/playwright-tests#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  },
+  "dependencies": {
+    "playwright": "^1.66.0",
+    "playwright-core": "^1.66.0"
+  },
+  "description": ""
+}
