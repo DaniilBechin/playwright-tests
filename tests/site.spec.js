@@ -10,7 +10,7 @@ test('2. Работа с поиском (интерактив + форма)', as
   await page.goto('https://playwright.dev/');
   await page.getByRole('button', { name: 'Search' }).click();
   await page.getByPlaceholder('Search docs').fill('locators');
-  await expect(page.getByText('Locators')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Resilient locators' })).toBeVisible();
 });
 
 test('3. Переход на другую страницу', async ({ page }) => {
